@@ -1,24 +1,41 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Hakawy
 
-# Run and deploy your AI Studio app
+An Egyptian folktales reading app: browse story collections, read a full story, leave
+comments, submit your own story and chat with an AI assistant about what you read.
 
-This contains everything you need to run your app locally.
+**Stack:** React 19, Vite, TypeScript, Tailwind CSS, Firebase (Auth, Firestore, Storage),
+Google Gemini via `@google/genai`, jsPDF for PDF export.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1XOIrrzqw6KDC_ZSLT0qDTd57xoT4rLSE
+## Features
 
-## Run Locally
+- Story library with cards, categories and a skeleton loading state
+- Full story view with comments and an AI chat panel
+- Story submission form
+- PDF export of a story
+- Responsive sidebar layout with a splash screen
+- Ad placeholder component (unused by default)
 
-**Prerequisites:**  Node.js
+## Run locally
 
+```bash
+npm install
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The Firebase project config lives in `services/firebase.ts` and the Gemini call in
+`api/gemini.ts`. Replace both with your own project before deploying a fork.
 
----
+## Build
 
-Built by [Egytronic](https://egytronic.pages.dev/) — Youssef Khamis Ibrahim
+```bash
+npm run build
+npm run preview
+```
+
+## Status
+
+Working web app. Deployed through Netlify (`netlify.toml`). No automated tests yet.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
