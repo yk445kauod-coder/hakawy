@@ -1,5 +1,7 @@
 # Hakawy
 
+<p align="center"><img src="brand/banner.svg" alt="hakawy - Egyptian folktales, read aloud" width="100%"></p>
+
 An Egyptian folktales reading app: browse story collections, read a full story, leave
 comments, submit your own story and chat with an AI assistant about what you read.
 
